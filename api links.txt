@@ -1,0 +1,4 @@
+https://www.coingecko.com/en/api
+https://restcountries.com/
+https://docs.spacexdata.com/
+https://pypi.org/project/Wikipedia-API/
